@@ -1,5 +1,3 @@
-# Roadmap for Dragon project
-
 ## v0.4.X
 - [ ]  finish first plugin (03/25/2018)
 - [ ]  write tutorial how to create custom plugin (04/01/2018)
